@@ -54,7 +54,7 @@
 
     <!-- Dependency versions -->
     <dropwizard-metrics.version>4.2.40</dropwizard-metrics.version>
-    <mongodb.version>5.12.0</mongodb.version>
+    <mongodb.version>5.15.0</mongodb.version>
     <testcontainers.version>1.21.4</testcontainers.version>
 
     <!-- The version shown on the download page of the website -->
