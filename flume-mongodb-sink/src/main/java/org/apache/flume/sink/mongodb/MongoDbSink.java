@@ -353,7 +353,7 @@ public class MongoDbSink extends AbstractSink implements Configurable, BatchSize
     public static final class Provider extends AbstractComponentProvider<Sink> implements SinkProvider {
 
         public Provider() {
-            super("mongodb", MongoDbSink.class);
+            super("mongodb", MongoDbSink::new);
         }
     }
 }
