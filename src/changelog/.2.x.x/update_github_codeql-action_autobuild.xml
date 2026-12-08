@@ -3,6 +3,6 @@
        xmlns="https://logging.apache.org/xml/ns"
        xsi:schemaLocation="https://logging.apache.org/xml/ns https://logging.apache.org/xml/ns/log4j-changelog-0.xsd"
        type="updated">
-  <issue id="17" link="https://github.com/apache/logging-flume-mongodb/pull/17"/>
-  <description format="asciidoc">Update `github/codeql-action/autobuild` to version `4.38.2`</description>
+  <issue id="22" link="https://github.com/apache/logging-flume-mongodb/pull/22"/>
+  <description format="asciidoc">Update `github/codeql-action/autobuild` to version `4.39.5`</description>
 </entry>
