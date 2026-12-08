@@ -3,6 +3,6 @@
        xmlns="https://logging.apache.org/xml/ns"
        xsi:schemaLocation="https://logging.apache.org/xml/ns https://logging.apache.org/xml/ns/log4j-changelog-0.xsd"
        type="updated">
-  <issue id="16" link="https://github.com/apache/logging-flume-mongodb/pull/16"/>
+  <issue id="24" link="https://github.com/apache/logging-flume-mongodb/pull/24"/>
   <description format="asciidoc">Update `org.testcontainers:testcontainers-bom` to version `2.0.5`</description>
 </entry>
