@@ -3,5 +3,7 @@
        xmlns="https://logging.apache.org/xml/ns"
        xsi:schemaLocation="https://logging.apache.org/xml/ns https://logging.apache.org/xml/ns/log4j-changelog-0.xsd"
        type="added">
-  <description format="asciidoc">Writes Flume events to MongoDB</description>
+  <issue id="2" link="https://github.com/apache/logging-flume-mongodb/pull/2"/>
+  <issue id="10" link="https://github.com/apache/logging-flume-mongodb/pull/10"/>
+  <description format="asciidoc">Add the MongoDB sink, which writes each event as a document to a MongoDB collection, optionally selected by an event header. Events rejected by a unique index, e.g. redelivered events, are skipped</description>
 </entry>
