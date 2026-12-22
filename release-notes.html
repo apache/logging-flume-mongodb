@@ -116,39 +116,20 @@
 <h2 id="release-notes-2-x-x"><a class="anchor" href="#release-notes-2-x-x"></a>2.x.x</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>This is the first release of Apache Flume MongoDB, which provides a MongoDB sink for Apache Flume.</p>
+<p>This is the first release of Apache Flume MongoDB, which provides the MongoDB sink (<code>flume-mongodb-sink</code>).</p>
+</div>
+<div class="paragraph">
+<p>It requires Flume 2.0.0 or later.</p>
 </div>
 <div class="sect2">
 <h3 id="release-notes-2-x-x-added"><a class="anchor" href="#release-notes-2-x-x-added"></a>Added</h3>
 <div class="ulist">
 <ul>
 <li>
-<p>Writes Flume events to MongoDB</p>
-</li>
-</ul>
-</div>
-</div>
-<div class="sect2">
-<h3 id="release-notes-2-x-x-updated"><a class="anchor" href="#release-notes-2-x-x-updated"></a>Updated</h3>
-<div class="ulist">
-<ul>
-<li>
-<p>Update <code>github/codeql-action/analyze</code> to version <code>4.39.5</code> (<a href="https://github.com/apache/logging-flume-mongodb/pull/22">22</a>)</p>
+<p>Add the MongoDB sink, which writes each event as a document to a MongoDB collection, optionally selected by an event header. Events rejected by a unique index, e.g. redelivered events, are skipped (<a href="https://github.com/apache/logging-flume-mongodb/pull/2">2</a>, <a href="https://github.com/apache/logging-flume-mongodb/pull/10">10</a>)</p>
 </li>
 <li>
-<p>Update <code>github/codeql-action/autobuild</code> to version <code>4.39.5</code> (<a href="https://github.com/apache/logging-flume-mongodb/pull/22">22</a>)</p>
-</li>
-<li>
-<p>Update <code>github/codeql-action/init</code> to version <code>4.39.5</code> (<a href="https://github.com/apache/logging-flume-mongodb/pull/22">22</a>)</p>
-</li>
-<li>
-<p>Update <code>io.dropwizard.metrics:metrics-core</code> to version <code>4.2.40</code> (<a href="https://github.com/apache/logging-flume-mongodb/pull/15">15</a>)</p>
-</li>
-<li>
-<p>Update <code>org.mongodb:mongodb-driver-bom</code> to version <code>5.15.0</code> (<a href="https://github.com/apache/logging-flume-mongodb/pull/23">23</a>)</p>
-</li>
-<li>
-<p>Update <code>org.testcontainers:testcontainers-bom</code> to version <code>2.0.5</code> (<a href="https://github.com/apache/logging-flume-mongodb/pull/24">24</a>)</p>
+<p>Register the <code>mongodb</code> type alias with <code>ServiceLoader</code> (<a href="https://github.com/apache/logging-flume-mongodb/pull/20">20</a>, <a href="https://github.com/apache/logging-flume-mongodb/pull/27">27</a>, <a href="https://github.com/apache/logging-flume-mongodb/pull/28">28</a>)</p>
 </li>
 </ul>
 </div>
